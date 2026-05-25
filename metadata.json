@@ -1,0 +1,6 @@
+{
+  "name": "Phonics Classroom Stage",
+  "description": "An interactive, high-contrast English phonics word challenge game designed for classrooms. Features customizable phonics categories, standard slow-paced American English TTS audio guide, real-time student group leaderboards, and suspenseful random special event cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
